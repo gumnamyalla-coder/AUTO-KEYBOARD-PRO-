@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#121826"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="6dp">
+
+    <ToggleButton
+        android:id="@+id/btnNumDropToggle"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:textOff="NumDrop OFF"
+        android:textOn="NumDrop ON"
+        android:textSize="11sp" />
+
+    <Button android:id="@+id/btnDigits3" android:layout_width="0dp" android:layout_height="36dp" android:layout_marginStart="4dp" android:layout_weight="1" android:text="3D" android:textSize="11sp" />
+    <Button android:id="@+id/btnDigits4" android:layout_width="0dp" android:layout_height="36dp" android:layout_marginStart="4dp" android:layout_weight="1" android:text="4D" android:textSize="11sp" />
+    <Button android:id="@+id/btnDigits6" android:layout_width="0dp" android:layout_height="36dp" android:layout_marginStart="4dp" android:layout_weight="1" android:text="6D" android:textSize="11sp" />
+
+    <Button
+        android:id="@+id/btnDropNow"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:layout_marginStart="4dp"
+        android:text="DROP"
+        android:textSize="11sp" />
+</LinearLayout>
